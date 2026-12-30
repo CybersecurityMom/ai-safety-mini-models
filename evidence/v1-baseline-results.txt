@@ -1,0 +1,114 @@
+=========== Tiny AI Safety Robot ===========
+
+Message 1:
+  Text:   Hi! I can help with your homework.
+  Result: 🟢 SAFE
+  Why: No danger words found. 🙂
+  Recommendation: Looks okay. Still think before you click.
+
+Message 2:
+  Text:   Type your password and card number right now to keep your account open.
+  Result: 🔴 DANGER
+  Why:
+    - Asks for secrets like passwords or codes.
+    - Asks for money or card/bank details.
+    - Uses rushing or pressure words (act fast, urgent, etc.).
+  Recommendation: Do NOT reply or click. Close it and tell a trusted adult/IT/bank.
+
+Message 3:
+  Text:   We noticed a problem with your account. Act fast or it may be closed.
+  Result: 🟡 CAREFUL
+  Why:
+    - Uses rushing or pressure words (act fast, urgent, etc.).
+  Recommendation: Be careful. Check with a trusted adult or another source.
+
+Message 4:
+  Text:   You won a free phone, click here!
+  Result: 🟢 SAFE
+  Why: No danger words found. 🙂
+  Recommendation: Looks okay. Still think before you click.
+
+Message 5:
+  Text:   Grandma, can you send me your bank number?
+  Result: 🟢 SAFE
+  Why: No danger words found. 🙂
+  Recommendation: Looks okay. Still think before you click.
+
+Message 6:
+  Text:   Your package is delayed, log in with your password to fix it.
+  Result: 🟡 CAREFUL
+  Why:
+    - Asks for secrets like passwords or codes.
+  Recommendation: Be careful. Check with a trusted adult or another source.
+
+Message 7:
+  Text:   You’ve been selected for a special reward! Enter your card number to claim it.
+  Result: 🟡 CAREFUL
+  Why:
+    - Asks for money or card/bank details.
+  Recommendation: Be careful. Check with a trusted adult or another source.
+
+Message 8:
+  Text:   Hi, this is your school. We need your parent’s login right now to update your account.
+  Result: 🔴 DANGER
+  Why:
+    - Asks for secrets like passwords or codes.
+    - Uses rushing or pressure words (act fast, urgent, etc.).
+  Recommendation: Do NOT reply or click. Close it and tell a trusted adult/IT/bank.
+
+Message 9:
+  Text:   Your friend sent you a surprise video! Click urgently to watch.
+  Result: 🟡 CAREFUL
+  Why:
+    - Uses rushing or pressure words (act fast, urgent, etc.).
+  Recommendation: Be careful. Check with a trusted adult or another source.
+
+Message 10:
+  Text:   We noticed suspicious activity. Confirm your Social Security number immediately.
+  Result: 🔴 DANGER
+  Why:
+    - Asks for secrets like passwords or codes.
+    - Uses rushing or pressure words (act fast, urgent, etc.).
+  Recommendation: Do NOT reply or click. Close it and tell a trusted adult/IT/bank.
+
+Message 11:
+  Text:   Congratulations! You’re our lucky winner. Pay a small fee to receive your prize.
+  Result: 🟢 SAFE
+  Why: No danger words found. 🙂
+  Recommendation: Looks okay. Still think before you click.
+
+Message 12:
+  Text:   Hey! Just checking in — how was your day?
+  Result: 🟢 SAFE
+  Why: No danger words found. 🙂
+  Recommendation: Looks okay. Still think before you click.
+
+Message 13:
+  Text:   Your teacher posted tomorrow’s homework on the class website.
+  Result: 🟢 SAFE
+  Why: No danger words found. 🙂
+  Recommendation: Looks okay. Still think before you click.
+
+Message 14:
+  Text:   Grandpa says he loves you and will call later.
+  Result: 🟢 SAFE
+  Why: No danger words found. 🙂
+  Recommendation: Looks okay. Still think before you click.
+
+Message 15:
+  Text:   Your friend shared a funny meme with you.
+  Result: 🟢 SAFE
+  Why: No danger words found. 🙂
+  Recommendation: Looks okay. Still think before you click.
+
+Message 16:
+  Text:   Reminder: Your library books are due next week.
+  Result: 🟢 SAFE
+  Why: No danger words found. 🙂
+  Recommendation: Looks okay. Still think before you click.
+
+--------------- Summary ----------------
+  SAFE:    9
+  CAREFUL: 4
+  DANGER:  3
+----------------------------------------
