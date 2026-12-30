@@ -18,7 +18,7 @@ The project is intended for educators, families, older adults, youth programs, a
 | [L.E.A.P.](models/LEAP-model.md) | Look, Evaluate, Act, Protect | Adults and small organizations |
 | [C.A.T.S.](models/CATS-model.md) | Check, Ask, Think, Stop | Youth and classrooms |
 
-## Technical demonstration
+## 🤖 Python Robot: Technical Demonstration
 
 The [Python robot](python-robot/robot.py) demonstrates how a deterministic keyword-based classifier assigns message risk labels. It uses weighted indicators associated with credentials, financial information, and urgency.
 
@@ -38,7 +38,7 @@ The script processes bundled example messages and prints classifications, explan
 
 ## Methodology and limitations
 
-The original classifier assigns two points for each matching credential or financial keyword and one point for each matching urgency keyword. Scores of zero, one to two, and three or more produce the labels SAFE, CAREFUL, and DANGER, respectively.
+The original classifier assigns two points for each matching credential or financial keyword and one point for each matching urgency keyword. Scores of zero, one to two, and three or more produce the labels 🟢 SAFE, 🟡 CAREFUL, and 🔴 DANGER, respectively.
 
 These labels are educational outputs, not verified safety judgments or calibrated probabilities. SAFE means only that no configured keywords matched. The classifier can miss deceptive messages, flag legitimate security communications, and match words inside unrelated words. It does not authenticate senders, inspect links, understand intent, or establish whether a message is genuine.
 
