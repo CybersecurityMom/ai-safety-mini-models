@@ -70,6 +70,19 @@ These labels are educational outputs, not verified safety judgments or calibrate
 
 For example, a fraudulent prize message may receive SAFE, while a legitimate password security reminder may receive CAREFUL. These limitations provide opportunities to discuss false negatives, false positives, and human verification. Do not rely on the script as a production security control.
 
+## Version 1.0 baseline evaluation
+
+The original classifier was evaluated using its 16 bundled example messages. The recorded output contains nine SAFE, four CAREFUL, and three DANGER classifications.
+
+A retrospective comparison against proposed expected labels found that seven of ten suspicious examples received a warning (70%), while three received SAFE. Two additional cases were underclassified as CAREFUL rather than DANGER. These results describe this small educational example set only; they are not validated real-world accuracy measurements.
+
+| Resource | Purpose |
+| --- | --- |
+| [Baseline execution evidence](evidence/v1-baseline-results.txt) | Original recorded output |
+| [Evaluation test cases](evaluation/test-cases-v1.csv) | All 16 inputs, proposed expected labels, observed labels, and comparison |
+| [Evaluation report](evaluation/v1-evaluation-report.md) | Methodology, findings, limitations, and recommendations |
+| [Changelog](CHANGELOG.md) | Version history |
+
 ## Learning objectives
 
 - Recognize common warning signs in digital and AI-mediated communications.
@@ -82,8 +95,11 @@ For example, a fraudulent prize message may receive SAFE, while a legitimate pas
 ```text
 ai-safety-mini-models/
 ├── assets/          Branded header, framework icons, and original banner
+├── evidence/        Original baseline execution log
+├── evaluation/      Test cases and baseline evaluation report
 ├── models/          S.A.F.E., L.E.A.P., and C.A.T.S.
 ├── python-robot/    Python demonstration and execution guide
+├── CHANGELOG.md
 ├── LICENSE
 └── README.md
 ```
