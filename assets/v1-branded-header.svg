@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+<title id="title">AI Safety Mini Models by AQ’S CORNER LLC</title><desc id="desc">Black banner with a blue shield and pink checkmark. Human-centered AI safety education. Recognize, evaluate, protect.</desc>
+<rect width="1200" height="340" rx="22" fill="#151515"/>
+<path d="M150 65 225 92v73c0 55-31 91-75 115-44-24-75-60-75-115V92Z" stroke="#3ABAEB" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<path d="m109 165 28 28 55-65" stroke="#E967B8" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="280" y="86" font-size="23" font-weight="700" letter-spacing="4" fill="#3ABAEB">AQ’S CORNER LLC</text>
+<text x="280" y="161" font-size="62" font-weight="700" fill="#F7FAFC">AI Safety Mini Models</text>
+<text x="280" y="210" font-size="29" fill="#E967B8">Human-Centered AI Safety Education</text>
+<path d="M280 239H1130" stroke="#474747" stroke-width="2"/>
+<text x="280" y="285" font-size="23" font-weight="600" letter-spacing="3" fill="#E4E4E4">RECOGNIZE · EVALUATE · PROTECT</text></g>
+</svg>
