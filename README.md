@@ -1,111 +1,76 @@
-<p align="center">
-  <img src="assets/SAFEAIBanner-GitHub-Banner.png?raw=true" alt="AI Safety Mini Models Banner" width="100%">
-</p>
+# AI Safety Mini Models
 
+**Human-centered AI safety education | AQ’S CORNER LLC**
 
-# 🧸🛡️ AI Safety Mini Models  
-Simple, friendly AI safety tools for kids, families, seniors, and small businesses.
+![Version](https://img.shields.io/badge/version-1.0-3ABAEB) ![Python](https://img.shields.io/badge/Python-3-3776AB) ![License](https://img.shields.io/badge/license-MIT-lightgrey)
 
-This repository includes:
+## Overview
 
-- **3 human-friendly AI safety models**
-- **A tiny Python robot that detects dangerous messages**
-- **Activities, worksheets, and workshop tools**
-- **Beginner-focused learning materials for all ages**
+AI Safety Mini Models is an educational toolkit for developing digital threat awareness, responsible AI engagement, and informed human decision-making. It combines three accessible decision frameworks with a transparent, rules-based Python message classification demonstration.
 
-Everything here is designed to be:
-- Simple  
-- Explainable  
-- Fun  
-- Beginner-friendly  
+The project is intended for educators, families, older adults, youth programs, and small organizations. The frameworks are human decision aids, not trained machine learning models.
 
----
+## Educational frameworks
 
-# 🌟 Included AI Safety Models
+| Framework | Decision process | Intended audience |
+| --- | --- | --- |
+| [S.A.F.E.](models/SAFE-model.md) | Source, Ask, Feel, Exit | Families, older adults, beginners |
+| [L.E.A.P.](models/LEAP-model.md) | Look, Evaluate, Act, Protect | Adults and small organizations |
+| [C.A.T.S.](models/CATS-model.md) | Check, Ask, Think, Stop | Youth and classrooms |
 
-### 1. **S.A.F.E. – Source, Ask, Feel, Exit**  
-A gentle, confidence-building safety check for AI messages, chatbots, and pop-ups.  
-Perfect for kids, seniors, and new tech learners.
+## Technical demonstration
 
-### 2. **L.E.A.P. – Look, Evaluate, Act, Protect**  
-A practical decision-making model for small business teams and adult beginners.  
-Helps users slow down, understand context, and respond wisely.
+The [Python robot](python-robot/robot.py) demonstrates how a deterministic keyword-based classifier assigns message risk labels. It uses weighted indicators associated with credentials, financial information, and urgency.
 
-### 3. **C.A.T.S. – Check, Ask, Think, Stop**  
-A cartoon-style AI safety model ideal for classrooms and youth programs.  
-Simple, memorable, and fun for early learners.
+### Quick start
 
-📁 Models are located here:  
-`models/`
+Requires Python 3. No third-party Python packages are needed.
 
----
+```bash
+git clone https://github.com/CybersecurityMom/ai-safety-mini-models.git
+cd ai-safety-mini-models
+python3 python-robot/robot.py
+```
 
-# 🤖 Tiny Python Threat Detection Robot
+On Windows, use `py python-robot/robot.py` if the Python launcher is installed.
 
-A friendly, explainable script that reads messages and labels them:
+The script processes bundled example messages and prints classifications, explanations, recommendations, and a summary. See the [execution guide](python-robot/instructions.md).
 
-- 🟢 **safe**  
-- 🟡 **careful**  
-- 🔴 **danger**
+## Methodology and limitations
 
-It shows beginners how a rules-based threat detector works — using plain language, transparent logic, and fun examples.
+The original classifier assigns two points for each matching credential or financial keyword and one point for each matching urgency keyword. Scores of zero, one to two, and three or more produce the labels SAFE, CAREFUL, and DANGER, respectively.
 
-📂 Files located in `python-robot/`  
-- **`robot.py`** — The robot’s brain  
-- **`instructions.md`** — How to run it (kid-friendly & senior-friendly)
+These labels are educational outputs, not verified safety judgments or calibrated probabilities. SAFE means only that no configured keywords matched. The classifier can miss deceptive messages, flag legitimate security communications, and match words inside unrelated words. It does not authenticate senders, inspect links, understand intent, or establish whether a message is genuine.
 
----
+For example, a fraudulent prize message may receive SAFE, while a legitimate password security reminder may receive CAREFUL. These limitations provide opportunities to discuss false negatives, false positives, and human verification. Do not rely on the script as a production security control.
 
-# 🎨 Activities & Teaching Tools
+## Learning objectives
 
-All resources inside:  
-`activities/`
+- Recognize common warning signs in digital and AI-mediated communications.
+- Practice pausing, verifying, and seeking trusted assistance.
+- Understand the difference between automated classification and verified evidence.
+- Explore the limitations of deterministic safety rules.
 
-Includes:
-- Tiny Python Robot Activity Sheet  
-- Kids’ AI Detective Game  
-- C.A.T.S. Classroom Game  
-- Seniors’ S.A.F.E. Wallet Card  
-- Small Business LEAP Checklist  
+## Repository structure
 
-Perfect for:
-- Workshops  
-- Classrooms  
-- Libraries  
-- Senior centers  
-- Small business training  
-- Community digital safety events  
+```text
+ai-safety-mini-models/
+├── assets/          Original educational banner
+├── models/          S.A.F.E., L.E.A.P., and C.A.T.S.
+├── python-robot/    Python demonstration and execution guide
+├── LICENSE
+└── README.md
+```
 
----
+## Author
 
-# 🎯 Purpose
+**Aqueelah Emanuel**  
+Cybersecurity and AI Safety Educator | Founder & CEO, AQ’S CORNER LLC
 
-This project was created to help:
+[https://aqscorner.com](https://aqscorner.com)
 
-- Kids learn AI safety through simple, playful steps  
-- Seniors navigate digital messages with confidence  
-- Small businesses train employees in safe AI usage  
-- Educators teach cybersecurity without fear, confusion, or jargon  
+## License
 
-Everything here is **gentle, clear, empowering, and immediately useful**.
+Distributed under the [MIT License](LICENSE). Retain the copyright and permission notice as required by the license. Attribution to AQ’S CORNER LLC is appreciated.
 
----
-
-# ❤️ Author
-
-Created by **Aqueelah Emanuel**  
-Cybersecurity Analyst, AI Safety Educator, and Founder of **AQ’s Corner LLC**  
-*Where Motherhood Meets Cybersecurity™*
-
----
-
-# 🌐 License
-
-Free to use for:
-- Classrooms  
-- Workshops  
-- Libraries  
-- Senior programs  
-- Community education  
-
-Please credit **AQ’s Corner LLC** when sharing or presenting.
+*Version 1 is an educational prototype. No benchmark performance or production readiness is claimed.*
