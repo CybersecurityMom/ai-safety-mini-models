@@ -38,7 +38,11 @@ The script processes bundled example messages and prints classifications, explan
 
 ## Methodology and limitations
 
-The original classifier assigns two points for each matching credential or financial keyword and one point for each matching urgency keyword. Scores of zero, one to two, and three or more produce the labels 🟢 SAFE, 🟡 CAREFUL, and 🔴 DANGER, respectively.
+The original classifier assigns two points for each matching credential or financial keyword and one point for each matching urgency keyword. The classifier assigns risk scores using predefined keyword rules; the resulting classifications are:
+
+- 🟢 **SAFE** — Score of 0
+- 🟡 **CAREFUL** — Score of 1–2
+- 🔴 **DANGER** — Score of 3 or higher
 
 These labels are educational outputs, not verified safety judgments or calibrated probabilities. SAFE means only that no configured keywords matched. The classifier can miss deceptive messages, flag legitimate security communications, and match words inside unrelated words. It does not authenticate senders, inspect links, understand intent, or establish whether a message is genuine.
 
@@ -65,7 +69,7 @@ ai-safety-mini-models/
 ## Author
 
 **Aqueelah Emanuel**  
-Cybersecurity and AI Safety Educator | Founder & CEO, AQ’S CORNER LLC
+Cybersecurity Professional | Independent AI Safety & Evaluation Researcher | Founder & CEO, AQ’S CORNER LLC
 
 [https://aqscorner.com](https://aqscorner.com)
 
