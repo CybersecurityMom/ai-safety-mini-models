@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/v1-branded-header.svg" width="100%" alt="AQ’S CORNER LLC — AI Safety Mini Models. Human-centered AI safety education. Recognize, evaluate, protect.">
+</p>
+
 # AI Safety Mini Models
 
 **Human-centered AI safety education | AQ’S CORNER LLC**
@@ -12,11 +16,29 @@ The project is intended for educators, families, older adults, youth programs, a
 
 ## Educational frameworks
 
-| Framework | Decision process | Intended audience |
-| --- | --- | --- |
-| [S.A.F.E.](models/SAFE-model.md) | Source, Ask, Feel, Exit | Families, older adults, beginners |
-| [L.E.A.P.](models/LEAP-model.md) | Look, Evaluate, Act, Protect | Adults and small organizations |
-| [C.A.T.S.](models/CATS-model.md) | Check, Ask, Think, Stop | Youth and classrooms |
+<table>
+  <thead>
+    <tr>
+      <th align="center" width="33%"><a href="models/SAFE-model.md"><img src="assets/v1-safe-icon.svg" width="64" height="64" alt="Shield icon"><br>S.A.F.E.</a></th>
+      <th align="center" width="33%"><a href="models/LEAP-model.md"><img src="assets/v1-leap-icon.svg" width="64" height="64" alt="Decision layers icon"><br>L.E.A.P.</a></th>
+      <th align="center" width="33%"><a href="models/CATS-model.md"><img src="assets/v1-cats-icon.svg" width="64" height="64" alt="Graduation cap icon"><br>C.A.T.S.</a></th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center"><strong>Families &amp; older adults</strong><br>Source · Ask · Feel · Exit</td>
+      <td align="center"><strong>Adults &amp; organizations</strong><br>Look · Evaluate · Act · Protect</td>
+      <td align="center"><strong>Youth &amp; classrooms</strong><br>Check · Ask · Think · Stop</td>
+    </tr>
+    <tr>
+      <td align="center">Pause and verify suspicious messages.</td>
+      <td align="center">Make informed decisions when using AI and digital tools.</td>
+      <td align="center">Recognize unsafe requests and ask a trusted adult.</td>
+    </tr>
+  </tbody>
+</table>
+
+---
 
 ## 🤖 Python Robot: Technical Demonstration
 
@@ -38,7 +60,7 @@ The script processes bundled example messages and prints classifications, explan
 
 ## Methodology and limitations
 
-The original classifier assigns two points for each matching credential or financial keyword and one point for each matching urgency keyword. The classifier assigns risk scores using predefined keyword rules; the resulting classifications are:
+The original classifier assigns two points for each matching credential or financial keyword and one point for each matching urgency keyword; the resulting classifications are:
 
 - 🟢 **SAFE** — Score of 0
 - 🟡 **CAREFUL** — Score of 1–2
@@ -59,12 +81,14 @@ For example, a fraudulent prize message may receive SAFE, while a legitimate pas
 
 ```text
 ai-safety-mini-models/
-├── assets/          Original educational banner
+├── assets/          Branded header, framework icons, and original banner
 ├── models/          S.A.F.E., L.E.A.P., and C.A.T.S.
 ├── python-robot/    Python demonstration and execution guide
 ├── LICENSE
 └── README.md
 ```
+
+---
 
 ## Author
 
